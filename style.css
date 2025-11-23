@@ -1,3 +1,39 @@
+/* Global reset & base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--text-main);
+  background: var(--bg-main);
+  overflow-x: hidden;
+  overflow-y: auto;
+  transition: background 300ms ease, color 300ms ease;
+}
+
+/* A centered, responsive wrapper (if you ever use .container) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Make images & video scale nicely */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
 :root {
   /* Glass + theme vars (dark default) */
   --bg-main: #02030a;
@@ -86,9 +122,10 @@ body {
 .app {
   position: relative;
   min-height: 100vh;
-  width: 100vw;
+  width: 100%;
   overflow: hidden;
 }
+
 
 .hud {
   position: relative;
@@ -792,4 +829,35 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  @media (max-width: 480px) {
+  .hud {
+    padding: 0.75rem;
+  }
+
+  .panel-cluster {
+    padding: 2rem 0.9rem 1.8rem;
+  }
+
+  .section-preview {
+    padding: 0.9rem 1rem 1.1rem;
+    font-size: 0.82rem;
+  }
+
+  .nav-bar {
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+    justify-content: center;
+  }
+
+  .nav-item {
+    padding: 0.32rem 0.7rem;
+    font-size: 0.65rem;
+  }
+
+  .theme-toggle-wrapper {
+    transform: scale(0.55);
+    margin-left: 0.2rem;
+  }
+}
+
 }
