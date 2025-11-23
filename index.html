@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prathamesh Khedkar · Futuristic Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font (optional, can remove if you want system font only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background video -->
+  <video id="bg-video" autoplay muted loop playsinline preload="none"
+    poster="assets/video-poster.jpg">
+    <!-- TODO: replace src value with your actual video path -->
+    <source src="140733-775596128.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="video-overlay"></div>
+  <div class="noise-overlay"></div>
+
+  <div class="app">
+    <main class="hud">
+      <!-- TOP HUD -->
+      <header class="hud-top" role="banner">
+        <div class="brand" aria-label="Prathamesh Khedkar Portfolio Environment">
+          <div class="brand-orbit"></div>
+          <div>
+            <div class="brand-text-main">PORTFOLIO ENVIRONMENT</div>
+            <div class="brand-text-sub">
+              Prathamesh Khedkar · Futuristic Blackhole Interface
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-top-right">
+          <div class="pill">
+            <span class="status-dot"></span> REAL-TIME EXPERIENCE · VIDEO
+          </div>
+
+          <!-- THEME TOGGLE (moon / sun) -->
+          <div class="theme-toggle-wrapper">
+            <input type="checkbox" id="theme-toggle-checkbox" aria-label="Toggle light / dark theme">
+            <label for="theme-toggle-checkbox" class="theme-toggle">
+              <span class="toggle-button">
+                <span class="crater crater-1"></span>
+                <span class="crater crater-2"></span>
+                <span class="crater crater-3"></span>
+                <span class="crater crater-4"></span>
+                <span class="crater crater-5"></span>
+                <span class="crater crater-6"></span>
+                <span class="crater crater-7"></span>
+              </span>
+              <span class="star star-1"></span>
+              <span class="star star-2"></span>
+              <span class="star star-3"></span>
+              <span class="star star-4"></span>
+              <span class="star star-5"></span>
+              <span class="star star-6"></span>
+              <span class="star star-7"></span>
+              <span class="star star-8"></span>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <!-- CENTER: GLASS PANELS -->
+      <section class="hud-center" role="main">
+        <div class="panel-cluster">
+          <button class="panel" data-section="projects" aria-pressed="false">
+            <div class="panel-label">01 / MODULE</div>
+            <div class="panel-title"><span>Projects</span></div>
+            <div class="panel-caption-row">
+              <p class="panel-meta">
+                Selected builds, experiments & case studies by Prathamesh.
+              </p>
+            </div>
+            <div class="panel-glow-bar"></div>
+          </button>
+
+          <button class="panel" data-section="about" aria-pressed="false">
+            <div class="panel-label">02 / MODULE</div>
+            <div class="panel-title"><span>About Me</span></div>
+            <div class="panel-caption-row">
+              <p class="panel-meta">
+                Who I am, what I create and how I approach problems.
+              </p>
+              <span class="chip">PROFILE</span>
+            </div>
+            <div class="panel-glow-bar"></div>
+          </button>
+
+          <button class="panel" data-section="skills" aria-pressed="false">
+            <div class="panel-label">03 / MODULE</div>
+            <div class="panel-title"><span>Skills</span></div>
+            <div class="panel-caption-row">
+              <p class="panel-meta">
+                Tech stack, tools and specialties in my orbit.
+              </p>
+              <span class="chip">STACK</span>
+            </div>
+            <div class="panel-glow-bar"></div>
+          </button>
+
+          <button class="panel" data-section="contact" aria-pressed="false">
+            <div class="panel-label">04 / MODULE</div>
+            <div class="panel-title"><span>Contact</span></div>
+            <div class="panel-caption-row">
+              <p class="panel-meta">
+                Open to collaborations, roles and ambitious ideas.
+              </p>
+              <span class="chip">LINK</span>
+            </div>
+            <div class="panel-glow-bar"></div>
+          </button>
+        </div>
+      </section>
+
+      <!-- BOTTOM NAV + PREVIEW -->
+      <footer class="hud-bottom" role="contentinfo">
+        <div class="nav-shell">
+          <nav class="nav-bar" aria-label="Primary sections">
+            <button class="nav-item" data-section="about" aria-current="false">
+              <span>About</span>
+            </button>
+            <button class="nav-item active" data-section="projects" aria-current="page">
+              <span>Projects</span>
+            </button>
+            <button class="nav-item" data-section="skills" aria-current="false">
+              <span>Skills</span>
+            </button>
+            <button class="nav-item" data-section="contact" aria-current="false">
+              <span>Contact</span>
+            </button>
+          </nav>
+        </div>
+
+        <section class="section-preview" id="section-preview">
+          <div class="section-preview-title">
+            <span class="section-preview-highlight">Projects</span> · Selected Work
+          </div>
+          <div class="section-preview-body">
+            <!-- Filled dynamically by script.js -->
+          </div>
+        </section>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
